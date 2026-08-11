@@ -23,20 +23,19 @@ An interactive **Loan Approval Analysis Dashboard created using Microsoft Excel*
 
 🖼️ Dashboard Preview
 
-![Loan Approval Analysis Dashboard](Loan-Approval-Analysis-Dashboard.png)
+![Loan Approval Analysis Dashboard](loan-approval-analysis-dashboard.png)
 
 📂 Project Files
 
 * `Loan_Approval_Analysis_Dashboard.xlsx` – Excel dashboard
-* `Loan_Approval_Analysis_Dashboard.png` – Dashboard screenshot
+* `loan-approval-analysis-dashboard.png` – Dashboard screenshot
 
 🚀 Skills Demonstrated
 
 **Excel | Data Analysis | KPI Creation | Data Visualization | Dashboard Development**
 
-📚 Learning Outcome
+##📚 Learning Outcome
 
 This project helped me gain practical experience in **Excel-based data analysis, visualization, and dashboard creation** as part of my Data Analytics learning journey.
 
 #Excel #ExcelDashboard #LoanApproval #DataAnalytics #DataVisualization
-
