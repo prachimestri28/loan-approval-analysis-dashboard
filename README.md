@@ -21,14 +21,18 @@ An interactive **Loan Approval Analysis Dashboard created using Microsoft Excel*
 * Property Area-wise Loan Analysis
 * Interactive Dashboard
 
+🖼️ Dashboard Preview
+
+![Loan Approval Analysis Dashboard](Loan_Approval_Analysis_Dashboard.png)
+
 📂 Project Files
 
 * `Loan_Approval_Analysis_Dashboard.xlsx` – Excel dashboard
-* `Loan_Approval-Analysis-Dashboard.png` – Dashboard screenshot
+* `Loan_Approval_Analysis_Dashboard.png` – Dashboard screenshot
 
 🚀 Skills Demonstrated
 
-Excel | Data Analysis | KPI Creation | Data Visualization | Dashboard Development**
+**Excel | Data Analysis | KPI Creation | Data Visualization | Dashboard Development**
 
 📚 Learning Outcome
 
