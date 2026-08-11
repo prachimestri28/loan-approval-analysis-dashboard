@@ -23,7 +23,7 @@ An interactive **Loan Approval Analysis Dashboard created using Microsoft Excel*
 
 🖼️ Dashboard Preview
 
-![Loan Approval Analysis Dashboard](Loan_Approval_Analysis_Dashboard.png)
+![Loan Approval Analysis Dashboard](Loan-Approval-Analysis-Dashboard.png)
 
 📂 Project Files
 
